@@ -1,0 +1,4 @@
+Через команду php -S localhost8000 index.php
+
+Логин админки - admin
+пароль админки - admin123

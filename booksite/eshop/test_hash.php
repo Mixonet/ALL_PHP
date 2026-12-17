@@ -1,0 +1,1 @@
+﻿<?php $db = new PDO("mysql:host=localhost;dbname=eshop;charset=utf8mb4", "root", "bBwl-sfo1-onadip0502"); $hash = $db->query("SELECT password FROM admins WHERE login='admin'")->fetchColumn(); var_dump($hash); var_dump(password_verify("admin123", $hash));

@@ -1,0 +1,1 @@
+﻿<?php $db = new PDO("mysql:host=localhost;dbname=eshop;charset=utf8mb4", "root", "bBwl-sfo1-onadip0502"); $hash = password_hash("admin123", PASSWORD_DEFAULT); $stmt = $db->prepare("UPDATE admins SET password = ? WHERE login = ?"); $stmt->execute([$hash, "admin"]); echo $hash, PHP_EOL;
